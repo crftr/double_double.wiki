@@ -16,9 +16,9 @@ We've decided to keep things very simple and only create a few accounts:
 * 'Spending' an expense account
 
 ```ruby
-DoubleDouble::Asset.create! name:'Cash', number: 11
+DoubleDouble::Asset.create!     name:'Cash',         number: 11
 DoubleDouble::Liability.create! name:'Grandpa Loan', number: 12
-DoubleDouble::Expense.create! name:'Spending', number: 13
+DoubleDouble::Expense.create!   name:'Spending',     number: 13
 ```
 Grandpa was kind enough to loan us $800 USD in cash for college textbooks.  To enter this we will require a entry which will affect both 'Cash' and 'Grandpa Loan'
 ```ruby
