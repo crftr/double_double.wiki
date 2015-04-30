@@ -1,4 +1,4 @@
-### Example Scenario: Track loan payments back to Grandpa.
+### Track loan payments back to Grandpa.
 
 The purpose of this first scenario is to learn how to:
 
