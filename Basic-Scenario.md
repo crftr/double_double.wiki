@@ -50,7 +50,7 @@ We deceided that we wanted to return $320 of the loan.
 ```ruby
 DoubleDouble::Entry.create!(
   description: 
-    'Payed back $320 to Grandpa',
+    'Paid back $320 to Grandpa',
   debits:[
     {account: 'Grandpa Loan', amount: '$320'}],
   credits:[
