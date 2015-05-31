@@ -41,12 +41,12 @@ DoubleDouble::Entry.create!(
   credits:[
     {account: 'Cash', amount: '$480'}])
 ```
-How much cash is left?
+What's our cash balance, now?
 
 ```ruby
 DoubleDouble::Account.named('Cash').balance.to_s           # => "320.00"
 ```
-We deceided that we wanted to return $320 of the loan.
+We decided that we wanted to return $320 of the loan.
 ```ruby
 DoubleDouble::Entry.create!(
   description: 
@@ -56,7 +56,7 @@ DoubleDouble::Entry.create!(
   credits:[
     {account: 'Cash', amount: '$320'}])
 ```
-How much do we still owe Grandpa?
+How much do we still owe Grandpa, now?
 ```ruby
 DoubleDouble::Account.named('Grandpa Loan').balance.to_s   # => "480.00"
 ```
@@ -64,7 +64,7 @@ How much did we spend?
 ```ruby
 DoubleDouble::Account.named('Spending').balance.to_s       # => "480.00"
 ```
-How much cash do we have left?
+How much cash is remaining?
 ```ruby
 DoubleDouble::Account.named('Cash').balance.to_s           # => "0.00"
 ```
